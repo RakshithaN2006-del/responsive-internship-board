@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "title": "AI/ML Intern",
+    "company": "NovaTech Labs",
+    "location": "Bengaluru, India",
+    "domain": "AI/ML",
+    "type": "Internship",
+    "duration": "3 months",
+    "description": "Work on machine learning models, data preprocessing, and AI-powered product features.",
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "Pandas"
+    ],
+    "applyUrl": "https://example.com/apply"
+  },
+  {
+    "id": 2,
+    "title": "Frontend Development Intern",
+    "company": "PixelWorks",
+    "location": "Remote",
+    "domain": "Web Development",
+    "type": "Internship",
+    "duration": "4 months",
+    "description": "Build responsive and accessible web interfaces using modern HTML, CSS, and JavaScript.",
+    "skills": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "applyUrl": "https://example.com/apply"
+  },
+  {
+    "id": 3,
+    "title": "Data Science Intern",
+    "company": "Insight Analytics",
+    "location": "Hyderabad, India",
+    "domain": "Data Science",
+    "type": "Internship",
+    "duration": "6 months",
+    "description": "Analyze datasets, create visualizations, and support data-driven business decisions.",
+    "skills": [
+      "Python",
+      "SQL",
+      "Data Analysis"
+    ],
+    "applyUrl": "https://example.com/apply"
+  },
+  {
+    "id": 4,
+    "title": "Software Engineering Intern",
+    "company": "CodeCraft Systems",
+    "location": "Pune, India",
+    "domain": "Software Development",
+    "type": "Internship",
+    "duration": "3 months",
+    "description": "Contribute to software features, debugging, testing, and collaborative development.",
+    "skills": [
+      "Java",
+      "Git",
+      "Problem Solving"
+    ],
+    "applyUrl": "https://example.com/apply"
+  },
+  {
+    "id": 5,
+    "title": "Computer Vision Intern",
+    "company": "VisionEdge",
+    "location": "Remote",
+    "domain": "AI/ML",
+    "type": "Internship",
+    "duration": "5 months",
+    "description": "Experiment with computer vision pipelines and image-processing techniques.",
+    "skills": [
+      "Python",
+      "OpenCV",
+      "Deep Learning"
+    ],
+    "applyUrl": "https://example.com/apply"
+  },
+  {
+    "id": 6,
+    "title": "Backend Development Intern",
+    "company": "CloudBridge",
+    "location": "Chennai, India",
+    "domain": "Web Development",
+    "type": "Internship",
+    "duration": "4 months",
+    "description": "Develop APIs and server-side features while learning production web development.",
+    "skills": [
+      "Node.js",
+      "REST API",
+      "JavaScript"
+    ],
+    "applyUrl": "https://example.com/apply"
+  }
+]

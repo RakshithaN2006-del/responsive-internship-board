@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Accessible and responsive internship board.">
+  <title>Internship Board</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#" aria-label="Internship Board home">
+        <span class="brand-mark">IB</span>
+        <span>Internship Board</span>
+      </a>
+      <span class="status">Student Opportunities</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">Find your next opportunity</p>
+        <h1>Explore internships that match your skills.</h1>
+        <p class="hero-text">Search and filter beginner-friendly opportunities across technology domains.</p>
+      </div>
+    </section>
+
+    <section class="controls-section" aria-labelledby="search-heading">
+      <div class="container">
+        <h2 id="search-heading" class="sr-only">Search and filter internships</h2>
+        <form id="filterForm" class="controls" role="search">
+          <div class="field search-field">
+            <label for="searchInput">Search internships</label>
+            <input id="searchInput" name="search" type="search"
+              placeholder="Search by role, company, skill..."
+              autocomplete="off">
+          </div>
+
+          <div class="field">
+            <label for="domainFilter">Domain</label>
+            <select id="domainFilter" name="domain">
+              <option value="all">All domains</option>
+            </select>
+          </div>
+
+          <button type="button" id="clearBtn" class="clear-btn">Clear filters</button>
+        </form>
+
+        <div class="results-bar" aria-live="polite">
+          <p id="resultsCount">Loading internships...</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="board-section" aria-labelledby="board-heading">
+      <div class="container">
+        <h2 id="board-heading">Available internships</h2>
+        <div id="errorState" class="state state-error" hidden role="alert">
+          <h3>Unable to load internships</h3>
+          <p>Please refresh the page and try again.</p>
+          <button id="retryBtn" class="primary-btn">Retry</button>
+        </div>
+
+        <div id="emptyState" class="state" hidden>
+          <div class="empty-icon" aria-hidden="true">⌕</div>
+          <h3>No internships found</h3>
+          <p>Try a different keyword or choose another domain.</p>
+        </div>
+
+        <div id="internshipGrid" class="internship-grid" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Built with semantic HTML, responsive CSS, and vanilla JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
